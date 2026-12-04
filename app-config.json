@@ -2,5 +2,9 @@
   "christmas": "auto",
   "snowfall": true,
   "snowCaps": true,
-  "snowAmount": 1.0
+  "snowAmount": 1.0,
+  "halloween": "auto",
+  "halloweenFall": true,
+  "halloweenWebs": true,
+  "halloweenAmount": 1.0
 }
